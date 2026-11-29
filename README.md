@@ -2,7 +2,7 @@
 
 ## Team
 - Name: John Melvin DC. Domingo | GitHub: constMelvin | Role: Product Owner (does not code)
-- Name: Carl Jumel E. Mercado | GitHub: | Role: QA / Scrum Master
+- Name: Carl Jumel E. Mercado | GitHub: carlmercado1542-dotcom | Role: QA / Scrum Master
 - Name: Laurence DC. Jose | GitHub: Laurence-Jost-st | Role: QA / Scrum Master
 - Name: Earl Christian B. Mabolo | GitHub: earl-chris | Role: Frontend Developer
 - Name: Baron Jordan A. Alterado | GitHub: odazzz | Role: Backend Developer
